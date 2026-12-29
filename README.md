@@ -1,62 +1,44 @@
-<div align="center">
+<h1 align="center">Juan Manuel Lombardi, PhD</h1>
+<p align="center"><strong>Computational physics &nbsp;·&nbsp; Atomistic simulation &nbsp;·&nbsp; Scientific software</strong><br>
+Postdoctoral researcher in the Theory Department at the Fritz Haber Institute, Berlin</p>
 
-# Juan Manuel Lombardi, PhD
+<p align="center"><a href="https://www.fhi.mpg.de/th-department/member?USRID=543">FHI</a> &nbsp;·&nbsp; <a href="https://orcid.org/0009-0002-3961-1426">ORCID</a> &nbsp;·&nbsp; <a href="https://www.fhi.mpg.de/publication-search/74752?person=/persons/resource/persons308358">Publications</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/juan-manuel-lombardi-830312434/">LinkedIn</a></p>
 
-**Computational Physicist · Research Scientist · Scientific Software Developer**
-
-Postdoctoral Researcher | Fritz Haber Institute of the Max Planck Society | Berlin, Germany
-
-[Institutional profile](https://www.fhi.mpg.de/th-department/member?USRID=543) · [LinkedIn](https://www.linkedin.com/in/juan-manuel-lombardi/)
-
-</div>
-
----
-
-## Research
-
-I develop computational methods and scientific software for understanding and discovering materials at the atomic scale. My work connects **statistical mechanics, electronic structure theory, atomistic simulation, machine learning, and high-performance computing**.
-
-- **Materials discovery:** evolutionary structure search, adaptive exploration, and AI-assisted scientific workflows.
-- **Thermodynamics:** Monte Carlo, nested sampling, advanced ensembles, and energy landscapes.
-- **Dynamics and kinetics:** rare events, reaction pathways, and learning dynamics beyond conventional transition-state approximations.
-- **Electrochemistry:** atomistic modeling of catalytic interfaces, surface reconstruction, and electrochemical reactions.
-
-## Featured research and software
-
-| Project | Description |
-| :--- | :--- |
-| **EZGA** | Evolutionary structure exploration and thermodynamic sampling of atomistic systems. [Framework paper](https://doi.org/10.1016/j.cpc.2026.110354) · [Sampling kernels](https://doi.org/10.1016/j.softx.2026.103286) |
-| **[GLPlot](https://github.com/AkarisDimitry/GLPlot)** | GPU-accelerated interactive scientific visualization with a Matplotlib-like Python interface. [Preprint](https://doi.org/10.26434/chemrxiv.15007777/v1) |
-| **[EZGA UI](https://github.com/AkarisDimitry/ezga-ui)** | Graphical interface for preparing input files and exploring structures with EZGA. |
-| **[DFT-CHE-Voltammetry](https://github.com/AkarisDimitry/DFT-CHE-Voltammetry)** | Electrochemical modeling integrating the computational hydrogen electrode with reaction and transport kinetics. |
-| **[Molecular Dynamics CUDA](https://github.com/AkarisDimitry/Molecular-Dynamic-Cuda)** | GPU-oriented molecular-dynamics simulation project. |
-| **[FAPV](https://github.com/AkarisDimitry/FAPV_FourWay_Chromatographic_Alignment)** | Functional alignment and restoration of quadrilinearity in four-way chromatographic data. |
+I study how catalysts change under reaction conditions. Which atomic structures form at an interface, and how often do they occur? I combine density functional theory, machine-learned interatomic potentials and statistical mechanics to answer these questions.
 
 <p align="center">
-<a href="https://github.com/AkarisDimitry/GLPlot"><img src="https://raw.githubusercontent.com/AkarisDimitry/GLPlot/main/examples/gallery/results/19_turbulent_vector_field_3d.png" width="85%" alt="GLPlot: three-dimensional turbulent vector-field visualization"></a>
-</p>
-<p align="center"><sub>Scientific visualization with GLPlot</sub></p>
+<a href="https://github.com/AkarisDimitry/GLPlot/blob/main/examples/gallery/02_scatter_fill.py"><img width="32%" src="https://raw.githubusercontent.com/AkarisDimitry/GLPlot/main/examples/gallery/results/02_scatter_fill.png" alt="Spiral point cloud"></a>
+<a href="https://github.com/AkarisDimitry/GLPlot/blob/main/examples/gallery/13_volumetric_nebula.py"><img width="32%" src="https://raw.githubusercontent.com/AkarisDimitry/GLPlot/main/examples/gallery/results/13_volumetric_nebula.png" alt="Volumetric nebula"></a>
+<a href="https://github.com/AkarisDimitry/GLPlot/blob/main/examples/gallery/19_turbulent_vector_field_3d.py"><img width="32%" src="https://raw.githubusercontent.com/AkarisDimitry/GLPlot/main/examples/gallery/results/19_turbulent_vector_field_3d.png" alt="Turbulent flow"></a>
+<br><sub>Three GLPlot examples. Select a figure to open the Python code that generated it.</sub></p>
+
+## Research software
+
+### [SAGE](https://gitlab.mpcdf.mpg.de/jmlombardi/sage) &nbsp;·&nbsp; Atomistic workflows
+
+Build surfaces, prepare DFT and molecular dynamics calculations, and compare the resulting structures. The graphical interface, command line and Python API share the same operations.
+
+[Install from PyPI](https://pypi.org/project/sage-lib/) · [Source on GitLab](https://gitlab.mpcdf.mpg.de/jmlombardi/sage)
+
+### [EZGA](https://gitlab.mpcdf.mpg.de/fhi-theory/EZGA) &nbsp;·&nbsp; Structure discovery and thermodynamics
+
+Search for low-energy atomic arrangements with evolutionary algorithms, then sample thermodynamic ensembles to estimate which structures are populated at a given temperature.
+
+[Source on GitLab](https://gitlab.mpcdf.mpg.de/fhi-theory/EZGA) · [Structure search](https://doi.org/10.1016/j.cpc.2026.110354) · [Transition kernels](https://doi.org/10.1016/j.softx.2026.103286)
+
+### [GLPlot](https://github.com/AkarisDimitry/GLPlot) &nbsp;·&nbsp; Interactive scientific visualization
+
+Explore millions of points, dense families of curves and 3D fields in Python. GLPlot uses OpenGL to render on the GPU through a Matplotlib-like interface.
+
+[Source on GitHub](https://github.com/AkarisDimitry/GLPlot) · [Example gallery](https://github.com/AkarisDimitry/GLPlot/tree/main/examples/gallery) · [Preprint](https://doi.org/10.26434/chemrxiv.15007777/v1)
 
 ## Selected publications
 
-- **EZGA: An evolutionary structure exploration framework.** <i>Computer Physics Communications</i> (2026). [DOI](https://doi.org/10.1016/j.cpc.2026.110354)
-- **EZGA transition kernels bridge structure discovery and thermodynamic sampling in one engine.** <i>SoftwareX</i> (2026). [DOI](https://doi.org/10.1016/j.softx.2026.103286)
-- **GLPlot: GPU-accelerated interactive scientific visualization with a Matplotlib-like interface.** <i>ChemRxiv</i> (2026). [Preprint](https://doi.org/10.26434/chemrxiv.15007777/v1)
+**[EZGA transition kernels bridge structure discovery and thermodynamic sampling in one engine](https://doi.org/10.1016/j.softx.2026.103286)**  
+*SoftwareX* **37**, 103286 (2027)
 
-## Other scientific projects
+**[EZGA: An evolutionary structure exploration framework](https://doi.org/10.1016/j.cpc.2026.110354)**  
+*Computer Physics Communications* **328**, 110354 (2026)
 
-[Chemometrics](https://github.com/AkarisDimitry/Chemometrics) · [Ising model](https://github.com/AkarisDimitry/ising_model) · [2D Navier–Stokes](https://github.com/AkarisDimitry/navier_stokes_2d) · [String dynamics](https://github.com/AkarisDimitry/TenseStringSim) · [Vibrating plates](https://github.com/AkarisDimitry/vibrating-2D-plate)
-
-## Methods and technologies
-
-| Domain | Tools and methods |
-| :--- | :--- |
-| Electronic structure | DFT, VASP, computational hydrogen electrode |
-| Atomistic simulation | ASE, molecular dynamics, Monte Carlo, nested sampling |
-| Machine learning | ML interatomic potentials, PyTorch, optimization |
-| Software engineering | Python, C/C++, CUDA, OpenGL, Git, Linux |
-| High-performance computing | Parallel workflows, GPU computing, numerical algorithms |
-
----
-
-I welcome collaborations in computational materials science, scientific machine learning, and reproducible scientific software.
+**[ddmo: A Compatible PySINDy Engine for Feature Optimization in Sparse Dynamical-System Discovery](https://doi.org/10.26434/chemrxiv.15010479/v1)**  
+*ChemRxiv* (2026) · Preprint
