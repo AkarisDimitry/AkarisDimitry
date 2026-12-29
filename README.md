@@ -8,23 +8,19 @@ I study how catalysts change under reaction conditions. Which atomic structures 
 
 <img width="100%" src="https://raw.githubusercontent.com/AkarisDimitry/AkarisDimitry/main/research.svg" alt="Animated protein structure, molecular dissociation on a surface and multicolored parametric curves">
 
-<p align="center"><sub>Animated illustrations · <a href="https://www.rcsb.org/structure/1LCD">Lac repressor (PDB 1LCD, chain A)</a> · Schematic dissociation · <a href="https://github.com/AkarisDimitry/GLPlot/tree/main/examples/gallery">Explore the GLPlot gallery</a></sub></p>
-
-## Research software
-
-### [SAGE](https://gitlab.mpcdf.mpg.de/jmlombardi/sage) &nbsp;·&nbsp; Atomistic workflows
+## [SAGE](https://gitlab.mpcdf.mpg.de/jmlombardi/sage) &nbsp;·&nbsp; Atomistic workflows
 
 Build surfaces, prepare DFT and molecular dynamics calculations, and compare the resulting structures. The graphical interface, command line and Python API share the same operations.
 
 [Install from PyPI](https://pypi.org/project/sage-lib/) · [Source on GitLab](https://gitlab.mpcdf.mpg.de/jmlombardi/sage)
 
-### [EZGA](https://gitlab.mpcdf.mpg.de/fhi-theory/EZGA) &nbsp;·&nbsp; Structure discovery and thermodynamics
+## [EZGA](https://gitlab.mpcdf.mpg.de/fhi-theory/EZGA) &nbsp;·&nbsp; Kinetics and thermodynamics
 
-Search for low-energy atomic arrangements with evolutionary algorithms, then sample thermodynamic ensembles to estimate which structures are populated at a given temperature.
+EZGA combines evolutionary structure discovery with thermodynamic sampling and kinetic analysis to study which atomic structures form, how stable they are and how they interconvert.
 
 [Source on GitLab](https://gitlab.mpcdf.mpg.de/fhi-theory/EZGA) · [Structure search](https://doi.org/10.1016/j.cpc.2026.110354) · [Transition kernels](https://doi.org/10.1016/j.softx.2026.103286)
 
-### [GLPlot](https://github.com/AkarisDimitry/GLPlot) &nbsp;·&nbsp; Interactive scientific visualization
+## [GLPlot](https://github.com/AkarisDimitry/GLPlot) &nbsp;·&nbsp; Interactive scientific visualization
 
 Explore millions of points, dense families of curves and 3D fields in Python. GLPlot uses OpenGL to render on the GPU through a Matplotlib-like interface.
 
