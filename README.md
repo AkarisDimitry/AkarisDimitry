@@ -25,6 +25,13 @@ I study how catalysts change under reaction conditions. Which atomic structures 
 <h3><a href="https://gitlab.mpcdf.mpg.de/fhi-theory/EZGA">EZGA</a></h3>
 <p><strong>Kinetics and thermodynamics</strong></p>
 <p>Combine evolutionary structure discovery, thermodynamic sampling and kinetic analysis to explore atomic structures, their stability and transitions between them.</p>
+<p><strong>15 validated statistical methods</strong> · <a href="https://doi.org/10.1016/j.softx.2026.103286">SoftwareX, Table 1</a></p>
+<ul>
+<li>🟦 <strong>Equilibrium ensembles</strong><br><strong>Canonical MC (NVT) · Grand-canonical MC (GCMC) · Gibbs ensemble · NPT MC · Hamiltonian MC (HMC)</strong></li>
+<li>🟩 <strong>Density of states and partition functions</strong><br><strong>Canonical nested sampling · Wang–Landau sampling · Grand-canonical nested sampling</strong></li>
+<li>🟪 <strong>Generalized ensembles</strong><br><strong>Temperature replica exchange · Simulated tempering</strong></li>
+<li>🟧 <strong>Free-energy methods</strong><br><strong>Umbrella sampling + WHAM · Well-tempered metadynamics · Transition-matrix MC · Thermodynamic integration · Nonequilibrium work (Jarzynski, Crooks &amp; BAR)</strong></li>
+</ul>
 <p><a href="https://gitlab.mpcdf.mpg.de/fhi-theory/EZGA">Source on GitLab</a> &nbsp;·&nbsp; <a href="https://doi.org/10.1016/j.cpc.2026.110354">Structure search</a> &nbsp;·&nbsp; <a href="https://doi.org/10.1016/j.softx.2026.103286">Transition kernels</a></p>
 </td>
 </tr>
@@ -47,7 +54,7 @@ I study how catalysts change under reaction conditions. Which atomic structures 
 
 <table>
 <tr>
-<td width="220" valign="middle" align="center"><a href="https://doi.org/10.1016/j.softx.2026.103286"><img src="https://raw.githubusercontent.com/AkarisDimitry/AkarisDimitry/main/cards/cards/cards/cards/kernels.svg" width="220" alt="Conceptual transition-network illustration"></a></td>
+<td width="220" valign="middle" align="center"><a href="https://doi.org/10.1016/j.softx.2026.103286"><img src="https://raw.githubusercontent.com/AkarisDimitry/AkarisDimitry/main/cards/softx-paper-fig1.svg" width="220" alt="Transition-kernel architecture, original preprint Figure 1"></a><br><sub><a href="https://doi.org/10.26434/chemrxiv.15008068/v1">Preprint Fig. 1</a> · Lombardi et al. · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></sub></td>
 <td width="600" valign="middle">
 <h3><a href="https://doi.org/10.1016/j.softx.2026.103286">EZGA transition kernels bridge structure discovery and thermodynamic sampling in one engine</a></h3>
 <p><strong><em>SoftwareX</em> 37, 103286 (2027)</strong></p>
@@ -59,7 +66,7 @@ I study how catalysts change under reaction conditions. Which atomic structures 
 
 <table>
 <tr>
-<td width="220" valign="middle" align="center"><a href="https://doi.org/10.1016/j.cpc.2026.110354"><img src="https://raw.githubusercontent.com/AkarisDimitry/AkarisDimitry/main/cards/cards/cards/cards/cards/evolution.svg" width="220" alt="Conceptual energy-landscape illustration"></a></td>
+<td width="220" valign="middle" align="center"><a href="https://doi.org/10.1016/j.cpc.2026.110354"><img src="https://raw.githubusercontent.com/AkarisDimitry/AkarisDimitry/main/cards/cpc-paper-fig1.svg" width="220" alt="Original Figure 1, EZGA workflow"></a><br><sub>Fig. 1 · Lombardi et al. · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></sub></td>
 <td width="600" valign="middle">
 <h3><a href="https://doi.org/10.1016/j.cpc.2026.110354">EZGA: An evolutionary structure exploration framework</a></h3>
 <p><strong><em>Computer Physics Communications</em> 328, 110354 (2026)</strong></p>
@@ -71,7 +78,7 @@ I study how catalysts change under reaction conditions. Which atomic structures 
 
 <table>
 <tr>
-<td width="220" valign="middle" align="center"><a href="https://doi.org/10.26434/chemrxiv.15010479/v1"><img src="https://raw.githubusercontent.com/AkarisDimitry/AkarisDimitry/main/cards/cards/cards/cards/cards/cards/ddmo.svg" width="220" alt="Conceptual illustration of oscillatory dynamical-system data"></a></td>
+<td width="220" valign="middle" align="center"><a href="https://doi.org/10.26434/chemrxiv.15010479/v1"><img src="https://raw.githubusercontent.com/AkarisDimitry/AkarisDimitry/main/cards/ddmo-paper-figure1.svg" width="220" alt="Original workflow figure from the ddmo manuscript"></a><br><sub>Manuscript Fig. 1 · Lombardi et al.</sub></td>
 <td width="600" valign="middle">
 <h3><a href="https://doi.org/10.26434/chemrxiv.15010479/v1">ddmo: A Compatible PySINDy Engine for Feature Optimization in Sparse Dynamical-System Discovery</a></h3>
 <p><strong><em>ChemRxiv</em> (2026) · Preprint</strong></p>
