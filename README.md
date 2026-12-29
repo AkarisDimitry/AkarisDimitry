@@ -1,92 +1,62 @@
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=jmlombardi.jmlombardi"/>
-
-
-
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hello+World!+👋;+I'm+Juan+Manuel+Lombardi!;" />
-</h1>
-
-------------------------------------
-
-<h3 align="center">🔬 A passionate researcher and educator from Rosario 🌎🇦🇷</h3>
-<h3 align="center">🧪 Materials science. 🎓 phd. in physics ⚛️</h3>
-
-
-
-<div align="center"> 
-  <a href="mailto:jmlombardi@email.com">
-    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
-  </a>
-  <a href="https://linkedin.com/in/juan-manuel-lombardi" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
-  </a>
-</div>
-
-------------------------------------
-
-PhD student in Physics focusing on electronic properties of nanostructures. Experienced in teaching and research with several publications. Proficient in Python, Matlab, R, Fortran, TensorFlow, Keras, and Sklearn. Check out my repositories below for my contributions.
-
-*   🌍  I'm based in Rosario, Argentina
-*   🖥️  See my portfolio at [Minimal\_CV](http://github.com/AkarisDimitry/CV/blob/main/Minimal_CV.pdf)
-*   ✉️  You can contact me at [cyclopentanoperhydrophenanthre@gmail.com](mailto:cyclopentanoperhydrophenanthre@gmail.com)
-*   🧠  I'm learning dreamberd 🧠
-*   🤝  I'm open to collaborating on chemometrics, ML, electronic properties of nanostructures, ...### Skills
-
-<h2 align="center">🛠️ Main Technologies & Skills 🛠️</h2>
-<br/>
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=python,r,java,c,vscode,git,blender,photoshop" />
+
+# Juan Manuel Lombardi, PhD
+
+**Computational Physicist · Research Scientist · Scientific Software Developer**
+
+Postdoctoral Researcher | Fritz Haber Institute of the Max Planck Society | Berlin, Germany
+
+[Institutional profile](https://www.fhi.mpg.de/th-department/member?USRID=543) · [LinkedIn](https://www.linkedin.com/in/juan-manuel-lombardi/)
+
 </div>
 
+---
 
-## Publications 
-<sup> Only two publications are displayed here. For a complete list, please refer to my CV or contact me directly. </sup>
-- 2023 Structure and stability of metallo-porphyrin networks on Au(111) ...
-- 2020 Enhancing Hydrogen Evolution Activity of Au(111) ...
+## Research
 
-## Work Experience
-- 2022 - 2023 UNIVERSIDAD NACIONAL DE ROSARIO (UNR): Teacher, Physical Chemistry Department
-- 2016 - 2022 UNIVERSIDAD NACIONAL DE ROSARIO (UNR): Senior Teaching Assistant, Physical Chemistry Department
-- 2015 - 2017 UNIVERSIDAD NACIONAL DE ROSARIO (UNR): Junior Teaching Assistant, Organic Chemistry Department
+I develop computational methods and scientific software for understanding and discovering materials at the atomic scale. My work connects **statistical mechanics, electronic structure theory, atomistic simulation, machine learning, and high-performance computing**.
 
-## Contributions presented at International and Argentinian Scientific Meetings
-<sup> Only two Contributions are displayed here. For a complete list, please refer to my CV or contact me directly._ </sup>
-- Reaction of 2D metal-organic frameworks: metal porphyrins on Au(111)
-- Restoration of multilinearity in chromatographic data using an algorithm based on functional data analysis.
+- **Materials discovery:** evolutionary structure search, adaptive exploration, and AI-assisted scientific workflows.
+- **Thermodynamics:** Monte Carlo, nested sampling, advanced ensembles, and energy landscapes.
+- **Dynamics and kinetics:** rare events, reaction pathways, and learning dynamics beyond conventional transition-state approximations.
+- **Electrochemistry:** atomistic modeling of catalytic interfaces, surface reconstruction, and electrochemical reactions.
 
-## Awards
-<sup> Only two Awards are displayed here. For a complete list, please refer to my CV or contact me directly._ </sup>
-- 2022 Best Flash Poster selected by the Scientific Committee of NANO XX.
-- 2021 BIO Hackathon 2nd place
+## Featured research and software
 
-## Skills
-- Programming Skills (Most Relevant): Python, Matlab, C, C++, Java, openGL, R, Fortran, Cuda, Data science, Machine learning, Data mining ...
-- Libraries (Most Relevant): Numpy, Pandas, Numba, openCV ...
-- Tools (Most Relevant): Visual studio, Sublime, Linux, VASP, Gaussian, Blender, Photoshop, Illustrator...
+| Project | Description |
+| :--- | :--- |
+| **EZGA** | Evolutionary structure exploration and thermodynamic sampling of atomistic systems. [Framework paper](https://doi.org/10.1016/j.cpc.2026.110354) · [Sampling kernels](https://doi.org/10.1016/j.softx.2026.103286) |
+| **[GLPlot](https://github.com/AkarisDimitry/GLPlot)** | GPU-accelerated interactive scientific visualization with a Matplotlib-like Python interface. [Preprint](https://doi.org/10.26434/chemrxiv.15007777/v1) |
+| **[EZGA UI](https://github.com/AkarisDimitry/ezga-ui)** | Graphical interface for preparing input files and exploring structures with EZGA. |
+| **[DFT-CHE-Voltammetry](https://github.com/AkarisDimitry/DFT-CHE-Voltammetry)** | Electrochemical modeling integrating the computational hydrogen electrode with reaction and transport kinetics. |
+| **[Molecular Dynamics CUDA](https://github.com/AkarisDimitry/Molecular-Dynamic-Cuda)** | GPU-oriented molecular-dynamics simulation project. |
+| **[FAPV](https://github.com/AkarisDimitry/FAPV_FourWay_Chromatographic_Alignment)** | Functional alignment and restoration of quadrilinearity in four-way chromatographic data. |
 
-
-<p align="left">
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" height="36" alt="C" /></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" /></a><a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/csharp-colored.svg" width="36" height="36" alt="C#" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a><a href="https://go.dev/doc/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/go-colored.svg" width="36" height="36" alt="Go" /></a><a href="https://www.r-project.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/rlang-colored.svg" width="36" height="36" alt="rlang" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a><a href="https://www.ruby-lang.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/ruby-colored.svg" width="36" height="36" alt="Ruby" /></a><a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" height="36" alt="Java" /></a><a href="https://www.raspberrypi.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/raspberrypi-colored.svg" width="36" height="36" alt="Raspberry Pi" /></a><a href="https://store.arduino.cc/?gclid=Cj0KCQjw2eilBhCCARIsAG0Pf8uueBifykWcsSS4LPESeGQfxGVKJYnzV7bz471XfknQJy_1VINVWM8aAkLtEALw_wcB" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/arduino-colored.svg" width="36" height="36" alt="Arduino" /></a><a href="https://www.blender.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/blender-colored.svg" width="36" height="36" alt="Blender" /></a><a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" width="36" height="36" alt="Linux" /></a><a href="https://pytorch.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/pytorch-colored.svg" width="36" height="36" alt="PyTorch" /></a><a href="https://www.tensorflow.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tensorflow-colored.svg" width="36" height="36" alt="TensorFlow" /></a><a href="https://www.sketch.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sketch-colored.svg" width="36" height="36" alt="Sketch" /></a><a href="https://www.adobe.com/uk/products/illustrator.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/illustrator-colored.svg" width="36" height="36" alt="Illustrator" /></a><a href="https://www.adobe.com/uk/products/aftereffects.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aftereffects-colored.svg" width="36" height="36" alt="After Effects" /></a><a href="https://www.adobe.com/uk/products/photoshop.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored.svg" width="36" height="36" alt="Photoshop" /></a><a href="https://cloud.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/googlecloud-colored.svg" width="36" height="36" alt="Google Cloud" /></a>
+<p align="center">
+<a href="https://github.com/AkarisDimitry/GLPlot"><img src="https://raw.githubusercontent.com/AkarisDimitry/GLPlot/main/examples/gallery/results/19_turbulent_vector_field_3d.png" width="85%" alt="GLPlot: three-dimensional turbulent vector-field visualization"></a>
 </p>
+<p align="center"><sub>Scientific visualization with GLPlot</sub></p>
 
-<b>My GitHub Stats</b>
+## Selected publications
 
-<a href="http://www.github.com/AkarisDimitry"><img src="https://github-readme-stats.vercel.app/api?username=AkarisDimitry&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="AkarisDimitry's GitHub stats" /></a>
+- **EZGA: An evolutionary structure exploration framework.** <i>Computer Physics Communications</i> (2026). [DOI](https://doi.org/10.1016/j.cpc.2026.110354)
+- **EZGA transition kernels bridge structure discovery and thermodynamic sampling in one engine.** <i>SoftwareX</i> (2026). [DOI](https://doi.org/10.1016/j.softx.2026.103286)
+- **GLPlot: GPU-accelerated interactive scientific visualization with a Matplotlib-like interface.** <i>ChemRxiv</i> (2026). [Preprint](https://doi.org/10.26434/chemrxiv.15007777/v1)
 
-<a href="http://www.github.com/AkarisDimitry"><img src="https://github-readme-streak-stats.herokuapp.com/?user=AkarisDimitry&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+## Other scientific projects
 
-<a href="https://github.com/AkarisDimitry" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkarisDimitry&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+[Chemometrics](https://github.com/AkarisDimitry/Chemometrics) · [Ising model](https://github.com/AkarisDimitry/ising_model) · [2D Navier–Stokes](https://github.com/AkarisDimitry/navier_stokes_2d) · [String dynamics](https://github.com/AkarisDimitry/TenseStringSim) · [Vibrating plates](https://github.com/AkarisDimitry/vibrating-2D-plate)
 
-<div align="center">
-  <h2>🌟 My Contributions 🌟</h2>
-  <img alt="snake eating my contributions" src="https://github.com/AkarisDimitry/AkarisDimitry/blob/output/github-contribution-grid-snake.gif" />
-</div>
+## Methods and technologies
 
-<div align=center>
-  <img width=390 src="https://github-readme-stats.vercel.app/api?username=AkarisDimitry&count_private=true&show_icons=true&theme=react&border_radius=10" alt="readme stats" />
-  <img width=325 align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkarisDimitry&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10" alt="top langs" />
-</div>
+| Domain | Tools and methods |
+| :--- | :--- |
+| Electronic structure | DFT, VASP, computational hydrogen electrode |
+| Atomistic simulation | ASE, molecular dynamics, Monte Carlo, nested sampling |
+| Machine learning | ML interatomic potentials, PyTorch, optimization |
+| Software engineering | Python, C/C++, CUDA, OpenGL, Git, Linux |
+| High-performance computing | Parallel workflows, GPU computing, numerical algorithms |
 
-<h3 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=25&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Thank+you+for+stopping+by!+✌️;Feel+free+to+reach+out+on+LinkedIn!;Always+open+for+collaborations+and+discussions.">
-</h3>
+---
+
+I welcome collaborations in computational materials science, scientific machine learning, and reproducible scientific software.
