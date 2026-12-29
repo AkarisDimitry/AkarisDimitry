@@ -6,11 +6,9 @@ Postdoctoral researcher in the Theory Department at the Fritz Haber Institute, B
 
 I study how catalysts change under reaction conditions. Which atomic structures form at an interface, and how often do they occur? I combine density functional theory, machine-learned interatomic potentials and statistical mechanics to answer these questions.
 
-<p align="center">
-<a href="https://github.com/AkarisDimitry/GLPlot/blob/main/examples/gallery/02_scatter_fill.py"><img width="32%" src="https://raw.githubusercontent.com/AkarisDimitry/GLPlot/main/examples/gallery/results/02_scatter_fill.png" alt="Spiral point cloud"></a>
-<a href="https://github.com/AkarisDimitry/GLPlot/blob/main/examples/gallery/13_volumetric_nebula.py"><img width="32%" src="https://raw.githubusercontent.com/AkarisDimitry/GLPlot/main/examples/gallery/results/13_volumetric_nebula.png" alt="Volumetric nebula"></a>
-<a href="https://github.com/AkarisDimitry/GLPlot/blob/main/examples/gallery/19_turbulent_vector_field_3d.py"><img width="32%" src="https://raw.githubusercontent.com/AkarisDimitry/GLPlot/main/examples/gallery/results/19_turbulent_vector_field_3d.png" alt="Turbulent flow"></a>
-<br><sub>Three GLPlot examples. Select a figure to open the Python code that generated it.</sub></p>
+<img width="100%" src="https://raw.githubusercontent.com/AkarisDimitry/AkarisDimitry/main/research.svg" alt="Animated protein structure, molecular dissociation on a surface and multicolored parametric curves">
+
+<p align="center"><sub>Animated illustrations · <a href="https://www.rcsb.org/structure/1LCD">Lac repressor (PDB 1LCD, chain A)</a> · Schematic dissociation · <a href="https://github.com/AkarisDimitry/GLPlot/tree/main/examples/gallery">Explore the GLPlot gallery</a></sub></p>
 
 ## Research software
 
