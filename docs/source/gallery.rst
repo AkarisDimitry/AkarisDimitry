@@ -211,3 +211,13 @@ Related scientific computing
 `Molecular-Dynamic-Cuda <https://github.com/AkarisDimitry/Molecular-Dynamic-Cuda>`__
 provides a related CPU/OpenCL molecular dynamics implementation and
 `documentation <https://akarisdimitry.github.io/Molecular-Dynamic-Cuda/>`__.
+
+Reproducible developer tools
+----------------------------
+
+* `Random Repo <https://github.com/AkarisDimitry/random-repo>`__ creates
+  deterministic local Git fixtures with measured generation performance.
+  Explore the `animated history gallery <https://akarisdimitry.github.io/random-repo/gallery.html>`__.
+* `Unified Dummy Git History <https://github.com/AkarisDimitry/dummy-random-repo>`__
+  preserves the two original synthetic histories, provides verified file snapshots,
+  and includes an inspection API and `archive gallery <https://akarisdimitry.github.io/dummy-random-repo/gallery.html>`__.

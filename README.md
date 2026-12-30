@@ -84,6 +84,13 @@ actual project examples.
 
 Related projects: [Molecular-Dynamic-Cuda](https://github.com/AkarisDimitry/Molecular-Dynamic-Cuda) for CPU/OpenCL molecular simulation and [FAPV](https://github.com/AkarisDimitry/FAPV_FourWay_Chromatographic_Alignment), integrated into Chemometrics.
 
+### Reproducible developer tools
+
+| Project | Purpose | Documentation |
+| --- | --- | --- |
+| [Random Repo](https://github.com/AkarisDimitry/random-repo) | Deterministic local Git fixtures and measured generation benchmarks | [Gallery](https://akarisdimitry.github.io/random-repo/gallery.html) |
+| [Unified Dummy Git History](https://github.com/AkarisDimitry/dummy-random-repo) | Archived synthetic commit histories, verified file snapshots and an inspection API | [Gallery](https://akarisdimitry.github.io/dummy-random-repo/gallery.html) |
+
 ## Selected publications
 
 <table>
