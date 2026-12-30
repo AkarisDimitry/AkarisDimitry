@@ -148,7 +148,7 @@ A curated collection, compact previews and deterministic image selection.
 Mathematical patterns
 ---------------------
 
-Exact prime, divisor, sequence, fraction, partition and path algorithms.
+Exact arithmetic and four mathematical dashboards describing sixteen archived Project Euler problems.
 
 .. image:: ../../cards/projects/ProjectEuler.webp
    :alt: Exact arithmetic and sequences
@@ -204,6 +204,18 @@ Original coastal-city strategy model with reproducible simulation tournaments.
    :width: 680px
 
 `Source code and README <https://github.com/AkarisDimitry/seven_wonders>`__ · `Documentation <https://akarisdimitry.github.io/seven_wonders/>`__ · `Full gallery and animation <https://akarisdimitry.github.io/seven_wonders/gallery.html>`__
+
+Catan Strategy Lab
+------------------
+
+Independent tabletop decision advisor and original modular Archipelago strategy simulation with trained Monte Carlo and neural models.
+
+.. image:: ../../cards/projects/CatanStrategyLab.webp
+   :alt: Tabletop decisions and learned policies
+   :target: https://akarisdimitry.github.io/CatanStrategyLab/docs/gallery.html
+   :width: 680px
+
+`Source code and README <https://github.com/AkarisDimitry/CatanStrategyLab>`__ · `Documentation <https://akarisdimitry.github.io/CatanStrategyLab/docs/>`__ · `Full gallery and animation <https://akarisdimitry.github.io/CatanStrategyLab/docs/gallery.html>`__
 
 Related scientific computing
 ----------------------------

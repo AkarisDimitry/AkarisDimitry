@@ -20,7 +20,7 @@ statistical mechanics.
 Explore numerical models, scientific libraries, and reproducible visual examples.
 
 .. image:: ../../cards/portfolio.png
-   :alt: Overview of sixteen scientific and software project demonstrations
+   :alt: Overview of seventeen scientific and software project demonstrations
    :target: gallery.html
    :width: 100%
 

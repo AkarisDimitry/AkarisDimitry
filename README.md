@@ -81,6 +81,7 @@ actual project examples.
 | [Document clustering](https://github.com/AkarisDimitry/PDF-classifier) | Data science | [Gallery](https://akarisdimitry.github.io/PDF-classifier/gallery.html) |
 | [Pastel Stack Lab](https://github.com/AkarisDimitry/Tetris) | Simulation | [Gallery](https://akarisdimitry.github.io/Tetris/gallery.html) |
 | [Harbor Cities Lab](https://github.com/AkarisDimitry/seven_wonders) | Simulation | [Gallery](https://akarisdimitry.github.io/seven_wonders/gallery.html) |
+| [Catan Strategy Lab](https://github.com/AkarisDimitry/CatanStrategyLab) | Monte Carlo and AI learning | [Interactive application](https://akarisdimitry.github.io/CatanStrategyLab/) · [Gallery](https://akarisdimitry.github.io/CatanStrategyLab/docs/gallery.html) |
 
 Related projects: [Molecular-Dynamic-Cuda](https://github.com/AkarisDimitry/Molecular-Dynamic-Cuda) for CPU/OpenCL molecular simulation and [FAPV](https://github.com/AkarisDimitry/FAPV_FourWay_Chromatographic_Alignment), integrated into Chemometrics.
 

@@ -43,9 +43,14 @@ def verify():
         if "://" not in path:
             assert (ROOT / path).is_file(), f"Missing README image {path}"
     gallery = (ROOT / "docs/source/gallery.rst").read_text(encoding="utf-8")
-    for repository in repos:
+    for project in projects:
+        repository = project["repository"]
+        docs_path = project.get("docs_path", "")
         assert f"cards/projects/{repository}.webp" in gallery
-        assert f"https://akarisdimitry.github.io/{repository}/gallery.html" in readme
+        assert (
+            f"https://akarisdimitry.github.io/{repository}/{docs_path}gallery.html"
+            in readme
+        )
     print(
         f"Verified {len(repos)} project entries, {FRAME_COUNT} frames and README assets."
     )

@@ -114,9 +114,9 @@
     "title": "Mathematical patterns",
     "category": "Mathematics",
     "subtitle": "Exact arithmetic and sequences",
-    "description": "Exact prime, divisor, sequence, fraction, partition and path algorithms.",
-    "revision": "4b7e3bc2bd8f5c0f9c604e9f1daf2cd45f27d9b6",
-    "still": "examples/results/mathematical_patterns.png",
+    "description": "Exact arithmetic and four mathematical dashboards describing sixteen archived Project Euler problems.",
+    "revision": "c2a1c92e51d052c4af8a1f6ba7a81581baeda5d8",
+    "still": "examples/results/problem_panels_number_theory.png",
     "motion": "examples/results/mathematical_patterns.gif"
   },
   {
@@ -158,5 +158,16 @@
     "revision": "74958af5b517a60777fbd2d99fc0e5a69f75d086",
     "still": "examples/results/harbor_strategy.png",
     "motion": "examples/results/harbor_strategy.gif"
+  },
+  {
+    "repository": "CatanStrategyLab",
+    "title": "Catan Strategy Lab",
+    "category": "Monte Carlo and AI learning",
+    "subtitle": "Tabletop decisions and learned policies",
+    "description": "Independent tabletop decision advisor and original modular Archipelago strategy simulation with trained Monte Carlo and neural models.",
+    "revision": "a1ceea597ce921034fe13cd3bdc1175f479fa634",
+    "docs_path": "docs/",
+    "still": "public/examples/strategy_dashboard.png",
+    "motion": "public/examples/expedition.gif"
   }
 ]

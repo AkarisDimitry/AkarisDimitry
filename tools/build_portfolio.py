@@ -58,7 +58,9 @@ def mosaic(projects, images, animated=False):
     )
     for index, (project, image) in enumerate(zip(projects, images, strict=True)):
         row, column = divmod(index, columns)
-        x = MARGIN + column * (CARD_WIDTH + GAP)
+        row_count = min(columns, len(projects) - row * columns)
+        offset = (columns - row_count) * (CARD_WIDTH + GAP) // 2
+        x = MARGIN + offset + column * (CARD_WIDTH + GAP)
         y = MARGIN + HEADER + row * (CARD_HEIGHT + GAP)
         accent = COLORS[(row + column) % len(COLORS)]
         draw.rounded_rectangle(
@@ -110,6 +112,8 @@ def write_gallery(projects):
         title = project["title"]
         github = f"https://github.com/AkarisDimitry/{repository}"
         website = f"https://akarisdimitry.github.io/{repository}/"
+        documentation = website + project.get("docs_path", "")
+        gallery = documentation + "gallery.html"
         lines.extend(
             [
                 title,
@@ -119,11 +123,11 @@ def write_gallery(projects):
                 "",
                 f".. image:: ../../cards/projects/{repository}.webp",
                 f"   :alt: {project['subtitle']}",
-                f"   :target: {website}gallery.html",
+                f"   :target: {gallery}",
                 "   :width: 680px",
                 "",
-                f"`Source code and README <{github}>`__ · `Documentation <{website}>`__ · "
-                f"`Full gallery and animation <{website}gallery.html>`__",
+                f"`Source code and README <{github}>`__ · `Documentation <{documentation}>`__ · "
+                f"`Full gallery and animation <{gallery}>`__",
                 "",
             ]
         )
