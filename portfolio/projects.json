@@ -1,0 +1,162 @@
+[
+  {
+    "repository": "molecular_dynamic",
+    "title": "Molecular dynamics",
+    "category": "Particle physics",
+    "subtitle": "Lennard-Jones fluid and collective motion",
+    "description": "Classical molecular dynamics, pair potentials, local fingerprints and flocking.",
+    "revision": "3db4d75eb6c4f34d61f65717e4deb5b51d1d77f8",
+    "still": "examples/results/particle_dashboard.png",
+    "motion": "examples/results/particle_motion.gif"
+  },
+  {
+    "repository": "ising_model",
+    "title": "Ising model",
+    "category": "Statistical physics",
+    "subtitle": "Spin lattices and magnetic ordering",
+    "description": "Vectorized two- and three-dimensional spin dynamics and phase transitions.",
+    "revision": "dc7e92a9ec3f45548dc75a45ab3ac8d3256c2878",
+    "still": "examples/results/phase_dashboard.png",
+    "motion": "examples/results/ising_phase_transition.gif"
+  },
+  {
+    "repository": "navier_stokes_2d",
+    "title": "Navier-Stokes 2D",
+    "category": "Fluid mechanics",
+    "subtitle": "Vortex flow and pressure diagnostics",
+    "description": "Incompressible flow on a staggered grid with FFT/DCT pressure projection.",
+    "revision": "33fa021aa7786150b9b5f41bab921503bb55cb46",
+    "still": "examples/results/flow_dashboard.png",
+    "motion": "examples/results/vortex_flow.gif"
+  },
+  {
+    "repository": "TenseStringSim",
+    "title": "Elastic string",
+    "category": "Wave mechanics",
+    "subtitle": "Reflected waves and elastic motion",
+    "description": "Elastic mass-spring dynamics with an interactive viewer and energy diagnostics.",
+    "revision": "02093bb3db542774f236d4491fb386a46cb21f6c",
+    "still": "examples/results/string_dashboard.png",
+    "motion": "examples/results/elastic_string.gif"
+  },
+  {
+    "repository": "vibrating-2D-plate",
+    "title": "Chladni patterns",
+    "category": "Wave mechanics",
+    "subtitle": "Standing waves and nodal lines",
+    "description": "Vibrating plate modes and grain accumulation around nodal patterns.",
+    "revision": "0d5498094b4297284e996489fb8b2bd21addcfcf",
+    "still": "examples/results/chladni_dashboard.png",
+    "motion": "examples/results/chladni_patterns.gif"
+  },
+  {
+    "repository": "DFT-CHE-Voltammetry",
+    "title": "CHE voltammetry",
+    "category": "Electrochemistry",
+    "subtitle": "Free energies, kinetics and transport",
+    "description": "Computational hydrogen electrode energetics and electrochemical reaction and transport models.",
+    "revision": "db033a4fc38328b886042459a92a0556d742eb28",
+    "still": "examples/results/voltammetry_dashboard.png",
+    "motion": "examples/results/che_voltammetry.gif"
+  },
+  {
+    "repository": "Chemometrics",
+    "title": "Chemometrics & FAPV",
+    "category": "Analytical chemistry",
+    "subtitle": "Multiway chromatographic alignment",
+    "description": "Functional alignment of pure vectors, tensor decomposition and quantitative calibration.",
+    "revision": "a9d86bb25a89783da81b08c6b9fdd4cc8ebd4a91",
+    "still": "examples/results/fapv_dashboard.png",
+    "motion": "examples/results/fapv_alignment.gif"
+  },
+  {
+    "repository": "opengl-tutorials",
+    "title": "OpenGL tutorials",
+    "category": "Graphics",
+    "subtitle": "GPU-instanced procedural geometry",
+    "description": "Portable C++ tutorial builds, validated glTF inputs and GPU-instancing examples.",
+    "revision": "7a03aba3589fd90342a8b911ed4b1b17c6797af4",
+    "still": "examples/results/instancing.png",
+    "motion": "examples/results/instancing.gif"
+  },
+  {
+    "repository": "stb",
+    "title": "stb libraries",
+    "category": "Graphics",
+    "subtitle": "Image processing and packing",
+    "description": "Portable examples using the upstream single-header C and C++ libraries.",
+    "revision": "036a22a24d9009b0939d95d10fa13e33b417c45d",
+    "still": "examples/results/graphics.png",
+    "motion": "examples/results/graphics.gif"
+  },
+  {
+    "repository": "ImgSqueezifier",
+    "title": "ImgSqueezifier",
+    "category": "Image processing",
+    "subtitle": "Measured image compression",
+    "description": "Python and C++ image optimizers enforcing actual encoded file size budgets.",
+    "revision": "4ad91c1897145d233e28351e17bcbfcb744f59e8",
+    "still": "examples/results/compression.png",
+    "motion": "examples/results/compression.gif"
+  },
+  {
+    "repository": "random_img",
+    "title": "Artwork explorer",
+    "category": "Visual computing",
+    "subtitle": "Raven artwork and image previews",
+    "description": "A curated collection, compact previews and deterministic image selection.",
+    "revision": "f84ba1fa6473b6045a14cbe1c9835bfa73467d9d",
+    "still": "examples/results/collection.png",
+    "motion": "examples/results/explorer.gif"
+  },
+  {
+    "repository": "ProjectEuler",
+    "title": "Mathematical patterns",
+    "category": "Mathematics",
+    "subtitle": "Exact arithmetic and sequences",
+    "description": "Exact prime, divisor, sequence, fraction, partition and path algorithms.",
+    "revision": "4b7e3bc2bd8f5c0f9c604e9f1daf2cd45f27d9b6",
+    "still": "examples/results/mathematical_patterns.png",
+    "motion": "examples/results/mathematical_patterns.gif"
+  },
+  {
+    "repository": "SortingMethodsBenchmark",
+    "title": "Sorting benchmarks",
+    "category": "Algorithms",
+    "subtitle": "Execution traces and timing",
+    "description": "Ten sorting algorithms, reproducible benchmarks and actual execution events.",
+    "revision": "3337a3422a0a8b640fa171a257f2172400710f20",
+    "still": "examples/results/benchmark.png",
+    "motion": "examples/results/sorting_steps.gif"
+  },
+  {
+    "repository": "PDF-classifier",
+    "title": "Document clustering",
+    "category": "Data science",
+    "subtitle": "Document groups and topic features",
+    "description": "Local PDF, Word and text extraction, unsupervised clustering and topic analysis.",
+    "revision": "ccaab31df5014043bad8ec2de1be75c9b1dfbfc4",
+    "still": "examples/results/clusters.png",
+    "motion": "examples/results/clusters.gif"
+  },
+  {
+    "repository": "Tetris",
+    "title": "Pastel Stack Lab",
+    "category": "Simulation",
+    "subtitle": "Falling shapes and board strategy",
+    "description": "Deterministic falling-shape puzzle with an interactive renderer.",
+    "revision": "0752f8c1902e3c0db7a709d62f2a382ab5ac88b0",
+    "still": "examples/results/stack_lab.png",
+    "motion": "examples/results/stack_lab.gif"
+  },
+  {
+    "repository": "seven_wonders",
+    "title": "Harbor Cities Lab",
+    "category": "Simulation",
+    "subtitle": "Resource drafting and city strategies",
+    "description": "Original coastal-city strategy model with reproducible simulation tournaments.",
+    "revision": "74958af5b517a60777fbd2d99fc0e5a69f75d086",
+    "still": "examples/results/harbor_strategy.png",
+    "motion": "examples/results/harbor_strategy.gif"
+  }
+]
